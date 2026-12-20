@@ -34,35 +34,35 @@
    clicking instead of typing.
    ===================================================================== */
 
-UPDATED("");   // shown on the site as the last update time
+UPDATED("20 Dec, 22:32");   // shown on the site as the last update time
 
 
 /* ---------------- Tue 15 Dec ---------------- */
-RESULT(1,   "", "");   // Cricket boys, Pool B: IISc v IISER Pune
+RESULT(1,   "PUNE", "111/8 v 115/3 Pune won by 7 wickets");   // Cricket boys, Pool B: IISc v IISER Pune
 RESULT(2,   "", "");   // Football boys, Pool A: IISER Thiruvananthapuram v IISER Mohali
 RESULT(3,   "", "");   // Football girls, Pool B: IISER Thiruvananthapuram v IISER Berhampur
-RESULT(4,   "", "");   // Kho-Kho girls, Pool B: IISER Pune v IISc
-RESULT(5,   "", "");   // Kabaddi boys, Pool A: IISER Bhopal v IISER Kolkata
-RESULT(6,   "", "");   // Kho-Kho girls, Pool A: IISER Mohali v IISER Kolkata
-RESULT(7,   "", "");   // Volleyball girls, Pool B: IISER Berhampur v IISER Thiruvananthapuram
-RESULT(8,   "", "");   // Kho-Kho boys, Pool C: IISER Kolkata v IISER Thiruvananthapuram
+RESULT(4,   "PUNE", "Pune won by 1 points and an innings");   // Kho-Kho girls, Pool B: IISER Pune v IISc
+RESULT(5,   "BPL", "45-41");   // Kabaddi boys, Pool A: IISER Bhopal v IISER Kolkata
+RESULT(6,   "KOL", "IISER Kolkata won by 3 points");   // Kho-Kho girls, Pool A: IISER Mohali v IISER Kolkata
+RESULT(7,   "BER", "2-0 (25-21, 25-15)");   // Volleyball girls, Pool B: IISER Berhampur v IISER Thiruvananthapuram
+RESULT(8,   "KOL", "14 - 8");   // Kho-Kho boys, Pool C: IISER Kolkata v IISER Thiruvananthapuram
 RESULT(9,   "", "");   // Football girls, Pool A: IISER Kolkata v IISc
-RESULT(10,  "", "");   // Basketball girls, Pool A: IISER Thiruvananthapuram v NISER
-RESULT(11,  "", "");   // Kabaddi boys, Pool B: NISER v IISER Berhampur
-RESULT(12,  "", "");   // Basketball boys, Pool C: IISER Pune v IISER Kolkata
-RESULT(13,  "", "");   // Kho-Kho boys, Pool A: IISc v IISER Berhampur
-RESULT(14,  "", "");   // Basketball girls, Pool B: IISER Kolkata v IISER Pune
+RESULT(10,  "TVM", "53-29");   // Basketball girls, Pool A: IISER Thiruvananthapuram v NISER
+RESULT(11,  "BER", "30-55");   // Kabaddi boys, Pool B: NISER v IISER Berhampur
+RESULT(12,  "KOL", "46-06");   // Basketball boys, Pool C: IISER Pune v IISER Kolkata
+RESULT(13,  "IISc", "07 - 11");   // Kho-Kho boys, Pool A: IISc v IISER Berhampur
+RESULT(14,  "KOL", "46-06");   // Basketball girls, Pool B: IISER Kolkata v IISER Pune
 RESULT(15,  "", "");   // Football boys, Pool C: IISER Berhampur v IISER Pune
-RESULT(16,  "", "");   // Basketball boys, Pool A: NISER v IISc
-RESULT(17,  "", "");   // Cricket boys, Pool A: IISER Kolkata v IISER Mohali
-RESULT(18,  "", "");   // Volleyball girls, Pool B: NISER v IISER Kolkata
-RESULT(19,  "", "");   // Basketball boys, Pool B: IISER Thiruvananthapuram v IISER Berhampur
-RESULT(20,  "", "");   // Volleyball girls, Pool A: IISc v IISER Pune
-RESULT(21,  "", "");   // Volleyball boys, Pool A: IISc v IISER Kolkata
-RESULT(22,  "", "");   // Volleyball boys, Pool B: IISER Berhampur v IISER Pune
-RESULT(23,  "", "");   // Carrom mixed, Pool A: IISER Pune v IISER Bhopal
-RESULT(24,  "", "");   // Carrom mixed, Pool B: IISc v NISER
-RESULT(25,  "", "");   // Carrom mixed, Pool A: IISER Berhampur v IISER Kolkata
+RESULT(16,  "IISc", "44-53");   // Basketball boys, Pool A: NISER v IISc
+RESULT(17,  "KOL", "94/10 v 93/7 IISER Kolkata won by 1 run");   // Cricket boys, Pool A: IISER Kolkata v IISER Mohali
+RESULT(18,  "KOL", "1-2 (25-19, 23-25, 10-25)");   // Volleyball girls, Pool B: NISER v IISER Kolkata
+RESULT(19,  "TVM", "54-46");   // Basketball boys, Pool B: IISER Thiruvananthapuram v IISER Berhampur
+RESULT(20,  "IISc", "2-0 (25-8, 25-14)");   // Volleyball girls, Pool A: IISc v IISER Pune
+RESULT(21,  "IISc", "2-0 (25-10, 25-11)");   // Volleyball boys, Pool A: IISc v IISER Kolkata
+RESULT(22,  "BER", "2-0 (25-18, 25-16)");   // Volleyball boys, Pool B: IISER Berhampur v IISER Pune
+RESULT(23,  "PUNE", "3-0");   // Carrom mixed, Pool A: IISER Pune v IISER Bhopal
+RESULT(24,  "IISc", "3-0");   // Carrom mixed, Pool B: IISc v NISER
+RESULT(25,  "BER", "3-0");   // Carrom mixed, Pool A: IISER Berhampur v IISER Kolkata
 
 /* ---------------- Wed 16 Dec ---------------- */
 RESULT(26,  "", "");   // Football boys, Pool C: NISER v IISER Berhampur
@@ -276,7 +276,7 @@ ATHLETICS("Javelin",  "Girls", ["", "", "", ""], ["", "", "", ""]);
 
 
 /* ---------------- MARCH PAST (1st, 2nd, 3rd, 4th) ---------------- */
-MARCH_PAST(["", "", "", ""]);
+MARCH_PAST(["IISc", "BPL", "PUNE", "NISER"]);
 
 
 /* ---------------- TIME CHANGES (organising committee revisions) ---------------- */
