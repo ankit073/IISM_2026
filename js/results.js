@@ -34,7 +34,7 @@
    clicking instead of typing.
    ===================================================================== */
 
-UPDATED("22 Dec, 00:55");   // shown on the site as the last update time
+UPDATED("22 Dec, 03:12");   // shown on the site as the last update time
 
 
 /* ---------------- Tue 15 Dec ---------------- */
@@ -61,7 +61,7 @@ RESULT(20,  "IISc", "2-0 (25-8, 25-14)");   // Volleyball girls, Pool A: IISc v 
 RESULT(21,  "IISc", "2-0 (25-10, 25-11)");   // Volleyball boys, Pool A: IISc v IISER Kolkata
 RESULT(22,  "BER", "2-0 (25-18, 25-16)");   // Volleyball boys, Pool B: IISER Berhampur v IISER Pune
 RESULT(23,  "PUNE", "3-0");   // Carrom mixed, Pool A: IISER Pune v IISER Bhopal
-RESULT(24,  "", "3-0");   // Carrom mixed, Pool B: IISc v NISER
+RESULT(24,  "IISc", "3-0");   // Carrom mixed, Pool B: IISc v NISER
 RESULT(25,  "BER", "3-0");   // Carrom mixed, Pool A: IISER Berhampur v IISER Kolkata
 
 /* ---------------- Wed 16 Dec ---------------- */
@@ -147,13 +147,13 @@ RESULT(100, "TPT", "2-1 (22-25, 25-14, 25-21)");   // Volleyball boys, Pool B: I
 RESULT(101, "MOH", "IISER Mohali Won by walkover");   // Kho-Kho girls, Pool A: IISER Thiruvananthapuram v IISER Mohali
 RESULT(102, "MOH", "4-1");   // Football boys, Runners-up league: IISER Mohali v NISER [A2 v C2]
 RESULT(103, "NISER", "63-25");   // Kabaddi boys, Pool B: NISER v IISER Pune
-RESULT(104, "", "");   // Kho-Kho boys, Runners-up league: IISc v Pool B runner-up [A2 v B2]
+RESULT(104, "BPL", "");   // Kho-Kho boys, Runners-up league: IISc v IISER Bhopal [A2 v B2]
 RESULT(105, "IISc", "31-12");   // Basketball girls, Pool A: IISc v NISER
 RESULT(106, "DRAW", "");   // Football girls, Pool A: IISER Kolkata v IISER Bhopal
 RESULT(107, "PUNE", "0-1");   // Football girls, Pool B: IISER Thiruvananthapuram v IISER Pune
 RESULT(108, "KOL", "61-60");   // Kabaddi boys, Pool A: IISER Kolkata v IISER Thiruvananthapuram
 RESULT(109, "BPL", "Won by 1 point and 3:10 min");   // Kho-Kho girls, Pool A: IISER Bhopal v IISER Kolkata
-RESULT(110, "", "");   // Kho-Kho boys, Runners-up league: Pool B runner-up v IISER Tirupati [B2 v C2]
+RESULT(110, "BPL", "");   // Kho-Kho boys, Runners-up league: IISER Bhopal v IISER Tirupati [B2 v C2]
 RESULT(111, "PUNE", "104/7 (15 overs) - 107/8 (15 overs)");   // Cricket boys, Pool B: IISER Tirupati v IISER Pune
 RESULT(112, "IISc", "2-5");   // Football boys, Pool B: IISER Bhopal v IISc
 RESULT(113, "DRAW", "0-0");   // Football girls, Pool B: IISER Tirupati v IISER Berhampur
@@ -193,7 +193,7 @@ RESULT(144, "BPL", "11-12");   // Kho-Kho boys, Semi-final 2: IISER Mohali v IIS
 RESULT(145, "TPT", "0-2 (18-25, 16-25)");   // Volleyball girls, Pool A: IISER Pune v IISER Tirupati
 RESULT(146, "BER", "138/5 - 120/7 (15 over)");   // Cricket boys, Pool B: IISER Berhampur v IISER Tirupati
 RESULT(147, "PUNE", "7-15");   // Kho-Kho girls, Semi-final 2: IISER Kolkata v IISER Pune [A2 v B1]
-RESULT(148, "", "2-1 (19-25, 30-28, 25-10)");   // Volleyball boys, Pool A: IISER Mohali v IISER Kolkata
+RESULT(148, "MOH", "2-1 (19-25, 30-28, 25-10)");   // Volleyball boys, Pool A: IISER Mohali v IISER Kolkata
 RESULT(149, "TPT", "1-2 (penalty shootout)");   // Football girls, Semi-final 1: IISER Bhopal v IISER Tirupati [A1 v B2]
 RESULT(150, "BPL", "1-2");   // Carrom mixed, Pool A: CEBS v IISER Bhopal
 RESULT(151, "PUNE", "1-2 (18-25, 25-22, 7-25)");   // Volleyball boys, Pool B: IISER Thiruvananthapuram v IISER Pune
@@ -209,7 +209,7 @@ RESULT(160, "BPL", "2-1 (24-26, 25-14, 25-16)");   // Volleyball boys, Pool B: I
 RESULT(161, "MOH", "46-41");   // Basketball boys, Semi-final 2: IISER Mohali v IISER Kolkata [B1 v D1]
 RESULT(162, "TPT", "2-1 (24-26, 25-13, 25-15)");   // Volleyball girls, Pool A: IISER Tirupati v IISER Mohali
 RESULT(163, "TPT", "28-30");   // Basketball girls, Semi-final 2: IISc v IISER Tirupati [A2 v B1]
-RESULT(164, "", "");   // Volleyball boys, Pool B: IISER Berhampur v IISER Thiruvananthapuram
+RESULT(164, "BER", "No Match");   // Volleyball boys, Pool B: IISER Berhampur v IISER Thiruvananthapuram
 RESULT(165, "IISc", "2-0 (25-13, 25-8)");   // Volleyball girls, Pool A: IISc v CEBS
 RESULT(166, "BPL", "92/9 - 90/7 (15 over)");   // Cricket boys, Pool A: IISER Bhopal v IISER Kolkata
 RESULT(167, "TVM", "");   // Volleyball girls, Pool B: IISER Thiruvananthapuram v IISER Bhopal
@@ -219,44 +219,44 @@ RESULT(170, "MOH", "1-2");   // Carrom mixed, Pool B: NISER v IISER Mohali
 
 /* ---------------- Sun 20 Dec ---------------- */
 RESULT(171, "TPT", "0-1");   // Football boys, Runners-up league: IISER Mohali v IISER Tirupati [A2 v B2]
-RESULT(172, "", "");   // Basketball girls, Bronze match: IISER Kolkata v IISc [L-SF1 v L-SF2]
+RESULT(172, "KOL", "");   // Basketball girls, Bronze match: IISER Kolkata v IISc [L-SF1 v L-SF2]
 RESULT(173, "IISc", "117/6 (15 over) - 93/10 (15 over)");   // Cricket boys, Semi-final 1: IISc v NISER [A1 v B2]
 RESULT(174, "BPL", "68-42");   // Kabaddi boys, Semi-final 1: IISER Bhopal v IISER Kolkata [A1 v SFQ-W]
 RESULT(175, "MOH", "47-40");   // Kabaddi boys, Semi-final 2: IISER Mohali v IISER Berhampur [A2 v B1]
-RESULT(176, "", "");   // Volleyball boys, Semi-final 2: Pool A runner-up v Pool B winner [A2 v B1]
+RESULT(176, "BPL", "");   // Volleyball boys, Semi-final 2: IISc v IISER Bhopal [A2 v B1]
 RESULT(177, "BER", "2-3 (20-25, 25-12, 14-25, 27-25, 9-15)");   // Volleyball girls, Semi-final 2: IISER Tirupati v IISER Berhampur [A2 v B1]
-RESULT(178, "", "");   // Basketball boys, Bronze match: IISc v IISER Kolkata [L-SF1 v L-SF2]
+RESULT(178, "KOL", "");   // Basketball boys, Bronze match: IISc v IISER Kolkata [L-SF1 v L-SF2]
 RESULT(179, "BPL", "2-1 (penalty shootout)");   // Football girls, Bronze match: IISER Bhopal v IISER Mohali [L-SF1 v L-SF2]
 RESULT(180, "IISc", "1-0");   // Football boys, Semi-final 2: IISc v IISER Tirupati [B1 v D1]
 RESULT(181, "IISc", "48-32");   // Kabaddi girls, Semi-final 1: IISc v IISER Mohali [A1 v B2]
-RESULT(182, "", "");   // Volleyball boys, Semi-final 1: Pool A winner v Pool B runner-up [A1 v B2]
+RESULT(182, "MOH", "");   // Volleyball boys, Semi-final 1: IISER Mohali v IISER Tirupati [A1 v B2]
 RESULT(183, "IISc", "3-0 (25-22, 25-10, 25-16)");   // Volleyball girls, Semi-final 1: IISc v IISER Thiruvananthapuram [A1 v B2]
 RESULT(184, "TPT", "3-2 (penalty shootout)");   // Football girls, Final: IISER Tirupati v IISER Pune [W-SF1 v W-SF2]
 RESULT(185, "TPT", "");   // Basketball girls, Final: IISER Thiruvananthapuram v IISER Tirupati [W-SF1 v W-SF2]
 RESULT(186, "BPL", "29-58");   // Kabaddi girls, Semi-final 2: IISER Kolkata v IISER Bhopal [A2 v B1]
 RESULT(187, "BPL", "98/10 (13.3 over) - 93/7 (15 over)");   // Cricket boys, Semi-final 2: IISER Bhopal v IISER Pune [A2 v B1]
 RESULT(188, "BPL", "");   // Basketball boys, Final: IISER Bhopal v IISER Mohali [W-SF1 v W-SF2]
-RESULT(189, "", "");   // Kabaddi boys, Bronze match: IISER Kolkata v IISER Berhampur [L-SF1 v L-SF2]
-RESULT(190, "", "");   // Volleyball boys, Bronze match: Loser SF 1 v Loser SF 2 [L-SF1 v L-SF2]
-RESULT(191, "", "");   // Volleyball girls, Bronze match: IISER Thiruvananthapuram v IISER Tirupati [L-SF1 v L-SF2]
+RESULT(189, "KOL", "");   // Kabaddi boys, Bronze match: IISER Kolkata v IISER Berhampur [L-SF1 v L-SF2]
+RESULT(190, "IISc", "");   // Volleyball boys, Bronze match: IISER Tirupati v IISc [L-SF1 v L-SF2]
+RESULT(191, "TPT", "");   // Volleyball girls, Bronze match: IISER Thiruvananthapuram v IISER Tirupati [L-SF1 v L-SF2]
 RESULT(192, "BPL", "Won by 1 point");   // Kho-Kho boys, Final: IISER Kolkata v IISER Bhopal [W-SF1 v W-SF2]
 RESULT(193, "MOH", "Won by 2 point and 1:20 min");   // Kho-Kho boys, Bronze match: NISER v IISER Mohali [L-SF1 v L-SF2]
 RESULT(194, "PUNE", "Won by 5 points");   // Kho-Kho girls, Final: IISc v IISER Pune [W-SF1 v W-SF2]
 RESULT(195, "BPL", "Won by 1 point and 2:20 min");   // Kho-Kho girls, Bronze match: IISER Bhopal v IISER Kolkata [L-SF1 v L-SF2]
 RESULT(196, "PUNE", "78/8 (10 over) -81/0 (9 over)");   // Cricket boys, Bronze match: NISER v IISER Pune [L-SF1 v L-SF2]
-RESULT(197, "", "");   // Carrom mixed, Semi-final 2: Pool A runner-up v Pool B winner [A2 v B1]
-RESULT(198, "", "");   // Carrom mixed, Semi-final 1: IISER Pune v Pool B runner-up [A1 v B2]
+RESULT(197, "IISc", "");   // Carrom mixed, Semi-final 2: IISc v IISER Berhampur [A2 v B1]
+RESULT(198, "PUNE", "");   // Carrom mixed, Semi-final 1: IISER Pune v IISER Mohali [A1 v B2]
 
 /* ---------------- Mon 21 Dec ---------------- */
-RESULT(199, "", "");   // Carrom mixed, Bronze match: Loser SF 1 v Loser SF 2 [L-SF1 v L-SF2]
+RESULT(199, "MOH", "");   // Carrom mixed, Bronze match: IISER Mohali v IISER Berhampur [L-SF1 v L-SF2]
 RESULT(200, "BPL", "");   // Cricket boys, Final: IISc v IISER Bhopal [W-SF1 v W-SF2]
-RESULT(201, "", "");   // Football boys, Bronze match: IISER Thiruvananthapuram v IISER Tirupati [L-SF1 v L-SF2]
-RESULT(202, "", "");   // Kabaddi girls, Bronze match: IISER Mohali v IISER Kolkata [L-SF1 v L-SF2]
+RESULT(201, "TVM", "");   // Football boys, Bronze match: IISER Thiruvananthapuram v IISER Tirupati [L-SF1 v L-SF2]
+RESULT(202, "KOL", "");   // Kabaddi girls, Bronze match: IISER Mohali v IISER Kolkata [L-SF1 v L-SF2]
 RESULT(203, "BPL", "");   // Kabaddi girls, Final: IISc v IISER Bhopal [W-SF1 v W-SF2]
 RESULT(204, "IISc", "");   // Volleyball girls, Final: IISc v IISER Berhampur [W-SF1 v W-SF2]
-RESULT(205, "", "");   // Carrom mixed, Final: Winner SF 1 v Winner SF 2 [W-SF1 v W-SF2]
+RESULT(205, "IISc", "");   // Carrom mixed, Final: IISER Pune v IISc [W-SF1 v W-SF2]
 RESULT(206, "PUNE", "");   // Football boys, Final: IISER Pune v IISc [W-SF1 v W-SF2]
-RESULT(207, "", "");   // Volleyball boys, Final: Winner SF 1 v Winner SF 2 [W-SF1 v W-SF2]
+RESULT(207, "BPL", "");   // Volleyball boys, Final: IISER Mohali v IISER Bhopal [W-SF1 v W-SF2]
 RESULT(208, "BPL", "");   // Kabaddi boys, Final: IISER Bhopal v IISER Mohali [W-SF1 v W-SF2]
 
 
@@ -284,9 +284,13 @@ RESCHEDULE(112, "2026-12-17", "13:25", "");   // Football boys, Pool B (timetabl
 
 
 /* ---------------- SET BY HAND ---------------- */
+TEAMS(104, "IISc", "BPL");
+TEAMS(110, "BPL", "TPT");
 TEAMS(144, "MOH", "BPL");
 TEAMS(173, "IISc", "NISER");
 TEAMS(187, "BPL", "PUNE");
+TEAMS(197, "IISc", "BER");
+TEAMS(198, "PUNE", "MOH");
 
 
 /* ---------------- ONLY IF NEEDED ----------------
